@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "offline-ai-fraud-detection"
+version = "0.1.0"
+description = "Offline, event-driven AI fraud detection system for mobile banking screenshots."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "easyocr==1.7.1",
+    "opencv-python==4.9.0.80",
+    "torch==2.10.0",
+    "numpy==1.26.2",
+    "pandas>=2.0.0",
+    "pydantic==2.5.0",
+    "pydantic-settings==2.2.1",
+    "python-dateutil==2.9.0",
+    "python-dotenv==1.0.0",
+    "streamlit>=1.28.0",
+    "structlog==25.5.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest==8.0.0",
+    "pytest-asyncio==0.23.0",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+addopts = "-ra -q"
