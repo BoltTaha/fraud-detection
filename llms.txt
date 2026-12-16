@@ -1,0 +1,14 @@
+# Offline Payment Screenshot Review
+
+> Offline computer vision project for reviewing payment screenshots captured at a point of sale.
+
+The README describes local extraction and review. Outputs are signals for review and the workflow depends on its supported input format.
+
+## Project sources
+- [Repository README](https://github.com/BoltTaha/fraud-detection#readme)
+
+## Author and portfolio
+- [Muhammad Taha (BoltTaha)](https://github.com/BoltTaha): Computer Vision & Video Intelligence Engineer.
+- [Portfolio and professional links](https://muhammadtaha.app/)
+- [Portfolio text index](https://muhammadtaha.app/llms.txt)
+- [Public repository index](https://github.com/BoltTaha/BoltTaha/blob/main/llms.txt)
